@@ -30,7 +30,7 @@ namespace Bank
                         if ((accountBalance - input) < 100)
                         {
 
-                            Console.WriteLine("\nConnot withdraw becaurse money will less 100");
+                            Console.WriteLine("\nConnot withdraw because money will less 100");
                         }
                         else
                         {
